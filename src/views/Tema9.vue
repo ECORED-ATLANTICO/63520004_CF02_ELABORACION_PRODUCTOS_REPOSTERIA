@@ -49,7 +49,7 @@
               
       .col-lg-4.col-md-8
         figure
-          img(src="@/assets/curso/tema9/img02.png", alt="Decoración en repostería").mx-auto
+          img(src="@/assets/curso/tema9/img02.png", alt="").mx-auto
 
     separador
     
@@ -173,7 +173,7 @@
             | Cumple con la normativa vigente.
       .col-lg-4.col-md-8
         figure
-          img(src="@/assets/curso/tema9/img07.png", alt="Decoración en repostería").mx-auto
+          img(src="@/assets/curso/tema9/img07.png", alt="").mx-auto
         
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
@@ -227,7 +227,7 @@
 
       .col-lg-4.col-md-8
         figure
-          img(src="@/assets/curso/tema9/img08.png", alt="Decoración en repostería").mx-auto
+          img(src="@/assets/curso/tema9/img08.png", alt="").mx-auto
 
 
     .row.align-items-stretch.justify-content-center.mb-3
@@ -266,7 +266,7 @@
             .row.justify-content-center.align-items-center.mb-0
               .col-12.col-md-auto.mb-3.mb-md-0
                 figure.img-50.width-mobile-25
-                  img(src="@/assets/curso/tema9/img09.png", alt="Normativa ambiental").mx-auto
+                  img(src="@/assets/curso/tema9/img09.png", alt="").mx-auto
               .col
                 p.mb-0 <b>Ley 99 de 1993:</b> crea el Sistema Nacional Ambiental (SINA) y establece principios generales de protección ambiental aplicables a toda actividad productiva, incluyendo la obligación de prevenir y controlar la contaminación.
 
@@ -275,7 +275,7 @@
             .row.justify-content-center.align-items-center.mb-0
               .col-12.col-md-auto.mb-3.mb-md-0
                 figure.img-50.width-mobile-25
-                  img(src="@/assets/curso/tema9/img10.png", alt="Normativa ambiental").mx-auto
+                  img(src="@/assets/curso/tema9/img10.png", alt="").mx-auto
               .col
                 p.mb-0 <b>Ley 1259 de 2008:</b> instaura el comparendo ambiental como instrumento de cultura ciudadana para sancionar a quienes infrinjan la normativa de aseo y limpieza. Las sanciones pueden ser pedagógicas (cursos, talleres) o económicas (multas), y aplican por acciones como sacar basura en horarios no autorizados, no separar residuos, arrojar basura en espacios públicos, entre otras.
 
@@ -284,7 +284,7 @@
             .row.justify-content-center.align-items-center.mb-0
               .col-12.col-md-auto.mb-3.mb-md-0
                 figure.img-50.width-mobile-25
-                  img(src="@/assets/curso/tema9/img11.png", alt="Normativa ambiental").mx-auto
+                  img(src="@/assets/curso/tema9/img11.png", alt="").mx-auto
               .col
                 p.mb-3 <b>Decreto 2981 de 2013:</b> reglamenta la prestación del servicio público de aseo y establece las obligaciones de los usuarios, incluyendo:
                 ul.lista-ul--color
@@ -306,7 +306,7 @@
             .row.justify-content-center.align-items-center.mb-0
               .col-12.col-md-auto.mb-3.mb-md-0
                 figure.img-50.width-mobile-25
-                  img(src="@/assets/curso/tema9/img09.png", alt="Normativa ambiental").mx-auto
+                  img(src="@/assets/curso/tema9/img09.png", alt="").mx-auto
               .col
                 p.mb-0 <b>Resolución 2184 de 2019:</b> adopta el código de colores para la separación de residuos sólidos (verde, blanco, negro) y establece la obligatoriedad de su implementación a nivel nacional.
 
@@ -316,7 +316,7 @@
           .row.justify-content-center.align-items-center.mb-0
             .col-12.col-md-auto.mb-3.mb-md-0
               figure.img-50.width-mobile-25
-                img(src="@/assets/curso/tema9/img10.png", alt="Normativa ambiental").mx-auto
+                img(src="@/assets/curso/tema9/img10.png", alt="").mx-auto
             .col
               p.mb-0 <b>Ley 1672 de 2013:</b> regula la gestión integral de residuos de aparatos eléctricos y electrónicos (RAEE), estableciendo responsabilidades para productores, comercializadores y consumidores. En repostería, aplica para equipos en desuso como hornos, batidoras, refrigeradores, entre otros.
 
@@ -325,7 +325,7 @@
           .row.justify-content-center.align-items-center.mb-0
             .col-12.col-md-auto.mb-3.mb-md-0
               figure.img-50.width-mobile-25
-                img(src="@/assets/curso/tema9/img11.png", alt="Normativa ambiental").mx-auto
+                img(src="@/assets/curso/tema9/img11.png", alt="").mx-auto
             .col
               p.mb-0 <b>Decreto 1076 de 2015:</b> decreto único reglamentario del sector ambiente, que compila normas relacionadas con residuos peligrosos y no peligrosos.
 
@@ -386,7 +386,7 @@
 
             .col-auto.d-none.d-lg-block
               figure
-                img(src="@/assets/curso/tema9/img12.png", alt="Icono formato").mx-auto.img-100
+                img(src="@/assets/curso/tema9/img12.png", alt="").mx-auto.img-100
 
 
 </template>

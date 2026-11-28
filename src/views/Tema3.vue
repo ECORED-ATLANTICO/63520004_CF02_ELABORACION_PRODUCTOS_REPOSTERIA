@@ -84,7 +84,7 @@
               
             .col-md-8.col-lg-5
               figure
-                img(src="@/assets/curso/tema3/img04.png", alt="Crema pastelera").mx-auto
+                img(src="@/assets/curso/tema3/img04.png", alt="").mx-auto
 
           .row.justify-content-center.align-items-center.p-2
             .col-lg-7.mb-4.mb-lg-0
@@ -93,7 +93,7 @@
 
             .col-md-8.col-lg-5
               figure
-                img(src="@/assets/curso/tema3/img05.png", alt="Crema mantequilla").mx-auto
+                img(src="@/assets/curso/tema3/img05.png", alt="").mx-auto
 
           .row.justify-content-center.align-items-center.p-2
             .col-lg-7.mb-4.mb-lg-0
@@ -102,7 +102,7 @@
 
             .col-md-8.col-lg-5
               figure
-                img(src="@/assets/curso/tema3/img06.png", alt="Crema chantilly").mx-auto
+                img(src="@/assets/curso/tema3/img06.png", alt="").mx-auto
 
           .row.justify-content-center.align-items-center.p-2
             .col-lg-7.mb-4.mb-lg-0
@@ -111,7 +111,7 @@
 
             .col-md-8.col-lg-5
               figure
-                img(src="@/assets/curso/tema3/img07.png", alt="Crema diplomática").mx-auto
+                img(src="@/assets/curso/tema3/img07.png", alt="").mx-auto
 
           .row.justify-content-center.align-items-center.p-2
             .col-lg-7.mb-4.mb-lg-0
@@ -120,7 +120,7 @@
 
             .col-md-8.col-lg-5
               figure
-                img(src="@/assets/curso/tema3/img08.png", alt="Crema muselina").mx-auto
+                img(src="@/assets/curso/tema3/img08.png", alt="").mx-auto
           
     separador
     
@@ -152,7 +152,7 @@
                   p.ms-5 Chocolate de alta calidad con mayor contenido de manteca de cacao (32-39 %), ideal para templar y moldear. Requiere un proceso de templado para lograr brillo y textura crujiente.
                 .col-lg-5
                   figure
-                    img(src="@/assets/curso/tema3/img11.png", alt="Cobertura de chocolate").mx-auto
+                    img(src="@/assets/curso/tema3/img11.png", alt="").mx-auto
 
             div(titulo="<i>Ganache</i>")
               .row.justify-content-center.align-items-center
@@ -171,7 +171,7 @@
 
                 .col-lg-5
                   figure
-                    img(src="@/assets/curso/tema3/img12.png", alt="Ganache").mx-auto
+                    img(src="@/assets/curso/tema3/img12.png", alt="").mx-auto
 
             div(titulo="Cobertura espejo (<i>Glaçage miroir</i>)")
               .row.justify-content-center.align-items-center
@@ -179,7 +179,7 @@
                   p.ms-5 Glaseado brillante y liso, elaborado con chocolate, leche condensada, gelatina y glucosa, que se vierte sobre pasteles congelados para obtener una superficie reflectante y profesional.
                 .col-lg-5
                   figure
-                    img(src="@/assets/curso/tema3/img13.png", alt="Glaseado espejo").mx-auto
+                    img(src="@/assets/curso/tema3/img13.png", alt="").mx-auto
           
     separador
 
@@ -205,7 +205,7 @@
                 p.ms-5 Azúcar caramelizada con crema de leche y mantequilla. Puede añadirse sal para obtener caramelo salado.
               .col-lg-5
                 figure
-                  img(src="@/assets/curso/tema3/img15.png", alt="Salsa de caramelo").mx-auto
+                  img(src="@/assets/curso/tema3/img15.png", alt="").mx-auto
 
           div(titulo="Salsa de frutos rojos")
             .row.justify-content-center.align-items-center
@@ -213,7 +213,7 @@
                 p.ms-5 Pulpa de frutas (fresas, frambuesas, moras) cocida con azúcar, puede espesarse ligeramente con almidón o reducirse por evaporación.
               .col-lg-5
                 figure
-                  img(src="@/assets/curso/tema3/img16.png", alt="Salsa de frutos rojos").mx-auto
+                  img(src="@/assets/curso/tema3/img16.png", alt="").mx-auto
 
           div(titulo="Salsa de chocolate")
             .row.justify-content-center.align-items-center
@@ -221,7 +221,7 @@
                 p.ms-5 Similar a la cobertura <i>ganache</i>, pero más líquida, con mayor proporción de líquido (leche, crema o agua).
               .col-lg-5
                 figure
-                  img(src="@/assets/curso/tema3/img17.png", alt="Salsa de chocolate").mx-auto
+                  img(src="@/assets/curso/tema3/img17.png", alt="").mx-auto
 
           div(titulo="Crema inglesa (<i>crème anglaise</i>)")
             .row.justify-content-center.align-items-center
@@ -229,7 +229,7 @@
                 p.ms-5 Crema ligera a base de leche, yemas y azúcar, cocida hasta 82-85 °C para espesar ligeramente sin hervir. Sirve como base para helados o como salsa para acompañar postres.
               .col-lg-5
                 figure
-                  img(src="@/assets/curso/tema3/img18.png", alt="Crema inglesa").mx-auto
+                  img(src="@/assets/curso/tema3/img18.png", alt="").mx-auto
       .col-md-8.col-lg-4.mb-3.mb-lg-0
         figure
           img(src="@/assets/curso/tema3/img22.png", data-aos="zoom-in")
@@ -256,7 +256,7 @@
       .col-md-6.col-lg-6.mb-4(data-aos="fade-right")
         .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
           .tarjeta-label__img-wrapper
-            img(src='@/assets/curso/tema3/img20.png' alt='fondant cubierta')
+            img(src='@/assets/curso/tema3/img20.png' alt='')
           .ms-lg-5.ms-0.ps-md-3
             p.mb-2 <b><i>Fondant</i> cubierta (<i>fondant pâtissier</i>)</b>: pasta de azúcar líquida y brillante que se vierte sobre pasteles (<i>petits fours</i>, bizcochos) para obtener una capa lisa y brillante. Se utiliza caliente (35 - 40 °C).
 
@@ -264,7 +264,7 @@
       .col-md-6.col-lg-6.mb-4(data-aos="fade-left")
         .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
           .tarjeta-label__img-wrapper
-            img(src="@/assets/curso/tema3/img21.png", alt="fondant modelable")
+            img(src="@/assets/curso/tema3/img21.png", alt="")
           .ms-lg-5.ms-0.ps-md-3
             p.mb-2 <b><i>Fondant</i> modelable (<i>sugar paste</i>)</b>: pasta de azúcar más firme que se extiende con rodillo y se moldea para cubrir tortas (<i>fondant</i> de cobertura) y crear figuras decorativas. Contiene glucosa, gelatina y grasa vegetal que le otorgan plasticidad.
             

@@ -10,7 +10,7 @@
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-5.col-md-8.mb-3.mb-lg-0
         figure
-          img(src="@/assets/curso/tema5/img01.png", alt="Decoración en repostería").mx-auto
+          img(src="@/assets/curso/tema5/img01.png", alt="").mx-auto
       .col-lg-7
         .bg-color-7.p-4.br-15
           .row.justify-content-center
@@ -36,25 +36,25 @@
         .col-lg-8
           SlyderF(columnas="col-md-12 col-lg-6")
             .tarjeta.bg-color-7.h-100
-              img(src='@/assets/curso/tema5/img05.png' alt='Helado')
+              img(src='@/assets/curso/tema5/img05.png' alt='')
               .p-4
                 h4.text-center Colores primarios: 
                 p.mb-0 Rojo, azul y amarillo. No se obtienen por mezcla y son la base para crear todos los demás colores.
                 
             .tarjeta.bg-color-7.h-100
-              img(src='@/assets/curso/tema5/img06.png' alt='Sorbete')
+              img(src='@/assets/curso/tema5/img06.png' alt='')
               .p-4
                 h4.text-center Colores secundarios: 
                 p.mb-0 Verde (azul + amarillo), naranja (amarillo + rojo), violeta (rojo + azul).
                 
             .tarjeta.bg-color-7.h-100
-              img(src='@/assets/curso/tema5/img07.png' alt='Semifrío')
+              img(src='@/assets/curso/tema5/img07.png' alt='')
               .p-4
                 h4.text-center Colores intermedios o terciarios: 
                 p.mb-0 Mezcla de un primario y un secundario adyacente (ej: amarillo verdoso, rojo anaranjado, azul violáceo).
 
             .tarjeta.bg-color-7.h-100
-              img(src='@/assets/curso/tema5/img08.png' alt='Semifrío')
+              img(src='@/assets/curso/tema5/img08.png' alt='')
               .p-4
                 h4.text-center Armonías de color: 
                 p.mb-0 Combinaciones agradables a la vista, como complementarios (opuestos en el círculo: rojo-verde, azul-naranja) o análogos (vecinos en el círculo: amarillo, amarillo-naranja, naranja).
@@ -87,7 +87,7 @@
                 p.ms-5 Herramienta fundamental para aplicar cremas, masas y glaseados con precisión. El manejo correcto incluye llenar solo hasta la mitad, eliminar burbujas de aire y aplicar presión uniforme con una mano mientras la otra guía la manga.
               .col-lg-5
                 figure
-                  img(src="@/assets/curso/tema5/img10.png", alt="Manga pastelera").mx-auto
+                  img(src="@/assets/curso/tema5/img10.png", alt="").mx-auto
 
           div(titulo="Boquillas (<i>tips</i>)")
             .row.justify-content-center.align-items-center
@@ -111,7 +111,7 @@
                     span #[b Rellena (#[em bismarck]):] para inyectar rellenos en el interior de masas.
               .col-lg-5
                 figure
-                  img(src="@/assets/curso/tema5/img11.png", alt="Boquillas").mx-auto
+                  img(src="@/assets/curso/tema5/img11.png", alt="").mx-auto
 
           div(titulo="Glaseado (<i>icing</i>)")
             .row.justify-content-center.align-items-center
@@ -119,7 +119,7 @@
                 p.ms-5 Puede ser fluido (para cubrir) o más espeso (para decorar con manga). El glaseado real (<i>royal icing</i>) se elabora con clara de huevo o merengue en polvo y azúcar <i>glass</i>, y se endurece al secar, ideal para decoraciones finas.
               .col-lg-5
                 figure
-                  img(src="@/assets/curso/tema5/img12.png", alt="Glaseado").mx-auto
+                  img(src="@/assets/curso/tema5/img12.png", alt="").mx-auto
       .col-md-8.col-lg-4.mb-3.mb-lg-0
         figure
           img(src="@/assets/curso/tema5/img13.png", data-aos="fade-down").mx-auto
@@ -136,35 +136,35 @@
       .row.justify-content-center.align-items-center.mb-0(data-aos="fade-right")
         .col-lg-4.col-md-8.mb-3.mb-lg-0
           figure
-            img(src='@/assets/curso/tema5/img14.png', alt='Presentación y emplatado')
+            img(src='@/assets/curso/tema5/img14.png', alt='')
         .col-lg-8
           SlyderF(columnas="col-md-12 col-lg-6")
             .tarjeta.bg-color-7.h-100
-              img(src='@/assets/curso/tema5/img15.png' alt='Altura y estructura')
+              img(src='@/assets/curso/tema5/img15.png' alt='')
               .p-4
                 h4.text-center Altura y estructura: 
                 p.mb-0 Crear dimensión apilando elementos (bizcocho, crema, fruta) o utilizando aros de emplatar.
                 
             .tarjeta.bg-color-7.h-100
-              img(src='@/assets/curso/tema5/img16.png' alt='Contraste')
+              img(src='@/assets/curso/tema5/img16.png' alt='')
               .p-4
                 h4.text-center Contraste: 
                 p.mb-0 Combinar texturas (crujiente con cremoso, suave con crocante), temperaturas (helado caliente con salsa fría o viceversa) y colores.
                 
             .tarjeta.bg-color-7.h-100
-              img(src='@/assets/curso/tema5/img17.png' alt='Salsas y coulis')
+              img(src='@/assets/curso/tema5/img17.png' alt='')
               .p-4
                 h4.text-center Salsas y <i>coulis</i>: 
                 p.mb-0 Aplicar con pulso firme, creando diseños (puntos, hilos, espejos, barridos). Utilizar biberones o cucharas para controlar el flujo.
 
             .tarjeta.bg-color-7.h-100
-              img(src='@/assets/curso/tema5/img18.png' alt='Elementos decorativos')
+              img(src='@/assets/curso/tema5/img18.png' alt='')
               .p-4
                 h4.text-center Elementos decorativos: 
                 p.mb-0 Hojas de menta, flores comestibles, polvos de colores (cacao, matcha, frutos rojos liofilizados), frutas frescas laminadas, crocantes, caramelos.
 
             .tarjeta.bg-color-7.h-100
-              img(src='@/assets/curso/tema5/img19.png' alt='Limpieza')
+              img(src='@/assets/curso/tema5/img19.png' alt='')
               .p-4
                 h4.text-center Limpieza: 
                 p.mb-0 El borde del plato debe estar impecable, sin manchas ni huellas. Menos es más: la sencillez elegante suele ser más efectiva.

@@ -37,7 +37,7 @@
                   p.ms-5 Son aquellos que pueden identificarse y asignarse de manera precisa a un producto específico. En repostería, los costos directos incluyen las materias primas utilizadas en una receta (harina, huevos, mantequilla, azúcar, chocolate, frutas), así como los empaques individuales de cada producto. Estos costos varían en proporción directa al volumen de producción y son fácilmente cuantificables mediante el escandallo o ficha técnica de costos.
                 .col-lg-5.col-md-8
                   figure
-                    img(src="@/assets/curso/tema7/img03.png", alt="Costo directo").mx-auto
+                    img(src="@/assets/curso/tema7/img03.png", alt="").mx-auto
 
             div(titulo="Costo indirecto")
               .row.justify-content-center.align-items-center
@@ -45,7 +45,7 @@
                   p.ms-5 Corresponden a aquellos gastos necesarios para la operación pero que no pueden asignarse directamente a un producto en particular, sino que deben distribuirse entre todos los productos elaborados. Ejemplos de costos indirectos en repostería son: servicios públicos (energía eléctrica, gas, agua), materiales de limpieza y desinfección, mantenimiento de equipos, arriendo del local, salarios del personal administrativo y de supervisión, y publicidad.
                 .col-lg-5.col-md-8
                   figure
-                    img(src="@/assets/curso/tema7/img04.png", alt="Costo indirecto").mx-auto
+                    img(src="@/assets/curso/tema7/img04.png", alt="").mx-auto
 
             div(titulo="Costo fijo")
               .row.justify-content-center.align-items-center
@@ -53,7 +53,7 @@
                   p.ms-5 Son aquellos que permanecen constantes independientemente del volumen de producción, dentro de un rango determinado de operación. En un negocio de repostería, los costos fijos incluyen el arriendo del local, los salarios del personal con contrato fijo, los seguros, las licencias de funcionamiento, y la depreciación de equipos. Estos costos deben cubrirse incluso en períodos de baja producción.
                 .col-lg-5.col-md-8
                   figure
-                    img(src="@/assets/curso/tema7/img05.png", alt="Costo fijo").mx-auto
+                    img(src="@/assets/curso/tema7/img05.png", alt="").mx-auto
 
             div(titulo="Costo variable")
               .row.justify-content-center.align-items-center
@@ -61,7 +61,7 @@
                   p.ms-5 Son aquellos que fluctúan en proporción directa al volumen de producción. A mayor cantidad de productos elaborados, mayores serán los costos variables. En repostería, los principales costos variables son las materias primas, los empaques, el combustible (gas) y, en algunos casos, la mano de obra por horas o por destajo.
                 .col-lg-5.col-md-8
                   figure
-                    img(src="@/assets/curso/tema7/img06.png", alt="Costo variable").mx-auto
+                    img(src="@/assets/curso/tema7/img06.png", alt="").mx-auto
 
 
     separador
@@ -96,7 +96,7 @@
 
       .col-lg-4.col-md-8
         figure
-          img(src="@/assets/curso/tema7/img07.png", alt="Rendimiento").mx-auto
+          img(src="@/assets/curso/tema7/img07.png", alt="").mx-auto
         
 
     .container
@@ -209,7 +209,7 @@
           .row.justify-content-center.align-items-center.mb-3
             .col-12.col-md-auto.mb-3.mb-md-0
               figure.img-100
-                img(src="@/assets/curso/tema7/img08.png", alt="Método de costo más margen").mx-auto
+                img(src="@/assets/curso/tema7/img08.png", alt="").mx-auto
             .col
               p.mb-0 <b>Método del factor (sobrecosto de materia prima):</b> este método consiste en multiplicar el costo de la materia prima por un factor que cubra los demás costos (mano de obra, costos indirectos, gastos fijos) y la utilidad deseada.
 
@@ -230,7 +230,7 @@
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-4.col-md-8.mb-4.mb-lg-0
         figure
-          img(src="@/assets/curso/tema7/img09.png", alt="Método de costo más margen").mx-auto
+          img(src="@/assets/curso/tema7/img09.png", alt="").mx-auto
 
       .col-lg-8
         .row.align-items-center.justify-content-center
@@ -239,7 +239,7 @@
               .row.justify-content-center.align-items-center.mb-3
                 .col-12.col-md-auto.mb-3.mb-md-0
                   figure.img-100
-                    img(src="@/assets/curso/tema7/img10.png", alt="Método de costo más margen").mx-auto
+                    img(src="@/assets/curso/tema7/img10.png", alt="").mx-auto
                 .col
                   p.mb-0 <b>Método del costo total más margen:</b> este método considera todos los costos asociados al producto (materia prima, mano de obra directa, costos indirectos asignados) y sobre ese total se aplica un margen de utilidad.
                   
@@ -262,7 +262,7 @@
           .row.justify-content-center.align-items-center.mb-3
             .col-12.col-md-auto.mb-3.mb-md-0
               figure.img-100
-                img(src="@/assets/curso/tema7/img11.png", alt="Método de costo más margen").mx-auto
+                img(src="@/assets/curso/tema7/img11.png", alt="").mx-auto
             .col
               p.mb-0 <b>Método basado en el mercado:</b> este método parte del análisis de los precios de la competencia y de la disposición a pagar del mercado objetivo. El precio se fija en un rango competitivo, y luego se verifica que los costos permitan operar con rentabilidad dentro de ese rango. Si los costos son superiores al precio de mercado, es necesario reducir costos, mejorar la eficiencia o diferenciar el producto para justificar un precio superior.
               

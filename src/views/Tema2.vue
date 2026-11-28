@@ -90,7 +90,7 @@
         .col-md-6.col-lg-6.col-xl-4.mb-4(data-aos="fade-down")
           .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
             .tarjeta-label__img-wrapper
-              img(src='@/assets/curso/tema2/img03.png' alt='Masa brisa')
+              img(src='@/assets/curso/tema2/img03.png' alt='')
             .ms-lg-5.ms-0.ps-md-3
               p.mb-2 <b>Masa brisa (<em>Pâte brisée</em>)</b>
               p.mb-0 Es la más neutra y versátil. Se elabora con harina, mantequilla, agua y sal. No contiene azúcar, lo que la hace apta tanto para preparaciones dulces como saladas (quiches, tartaletas). Su textura es firme pero quebradiza.
@@ -98,7 +98,7 @@
         .col-md-6.col-lg-6.col-xl-4.mb-4(data-aos="fade-down")
           .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
             .tarjeta-label__img-wrapper
-              img(src='@/assets/curso/tema2/img04.png' alt='Masa sucrée')
+              img(src='@/assets/curso/tema2/img04.png' alt='')
             .ms-lg-5.ms-0.ps-md-3
               p.mb-2 <b>Masa sucrée (<em>Pâte sucrée</em>)</b>
               p.mb-0 Contiene azúcar y yemas de huevo, además de harina y mantequilla. El azúcar y las yemas aportan mayor dulzor y una textura más arenosa y delicada. Es ideal para tartas de frutas y pasteles finos.
@@ -106,7 +106,7 @@
         .col-md-6.col-lg-6.col-xl-4.mb-4(data-aos="fade-up")
           .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
             .tarjeta-label__img-wrapper
-              img(src="@/assets/curso/tema2/img05.png", alt="Masa sablée")
+              img(src="@/assets/curso/tema2/img05.png", alt="")
             .ms-lg-5.ms-0.ps-md-3
               p.mb-2 <b>Masa sablée (<em>Pâte sablée</em>)</b>
               p.mb-0 Similar a la sucrée pero con mayor contenido de mantequilla y menor cantidad de líquido. La proporción de grasa es tan alta que la masa se vuelve extremadamente quebradiza. Es perfecta para galletas, bases de tartas muy finas y preparaciones que requieren una textura especialmente delicada.
@@ -158,7 +158,7 @@
         .col-md-12.col-lg-12.col-xl-12.mb-4(data-aos="fade-down")
           .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
             .tarjeta-label__img-wrapper
-              img(src='@/assets/curso/tema2/img08.png' alt='Bizcocho')
+              img(src='@/assets/curso/tema2/img08.png' alt='')
             .ms-lg-5.ms-0.ps-md-3
               p.mb-3 <b>Bizcochos</b>: pueden elaborarse por diferentes métodos:
               ul.lista-ul--color
@@ -177,14 +177,14 @@
       .col-md-6.col-lg-6.mb-4(data-aos="fade-down")
         .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
           .tarjeta-label__img-wrapper
-            img(src='@/assets/curso/tema2/img09.png' alt='Masa sucrée')
+            img(src='@/assets/curso/tema2/img09.png' alt='')
           .ms-lg-5.ms-0.ps-md-3
             p.mb-2 <b>Piononos</b>: bizcochos delgados y flexibles elaborados en bandejas planas (planchas), que se enrollan con crema una vez horneados y fríos. Requieren una proporción mayor de líquido para lograr la flexibilidad necesaria.
 
       .col-md-6.col-lg-6.mb-4(data-aos="fade-up")
         .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
           .tarjeta-label__img-wrapper
-            img(src="@/assets/curso/tema2/img10.png", alt="Masa sablée")
+            img(src="@/assets/curso/tema2/img10.png", alt="")
           .ms-lg-5.ms-0.ps-md-3
             p.mb-2 <b>Magdalenas</b>: masas batidas con aceite o mantequilla, horneadas en cápsulas individuales. Se caracterizan por su "cogollo" o copete característico, logrado por un choque térmico (horno muy caliente al inicio) y un reposo previo de la masa en refrigeración.
 
@@ -211,8 +211,8 @@
             b Figura 2. 
             span Técnicas de elaboración. Método genovés
         figure.mb-2
-          img.d-none.d-lg-block(src='@/assets/curso/tema2/img22.png', alt='Texto alternativo: La figura muestra la técnica de elaboración de una masa batida por medio del método genovés. A continuación, se explica después de la figura. 1. Calentar los huevos y el azúcar al baño María, batiendo constantemente, hasta alcanzar 40 - 45°C. 2. Retirar del fuego y batir a velocidad alta (con batidora eléctrica) hasta que la mezcla se enfríe, triplique su volumen y adquiera una textura espumosa y de color pálido. 3. Verificar el "punto de cinta": al levantar el batidor, la mezcla debe caer formando una cinta que permanece visible en la superficie durante algunos segundos. 4. Tamizar la harina sobre la mezcla y incorporarla con movimientos envolventes suaves, utilizando una espátula de goma. 5. Verter en moldes enharinados o con papel y hornear inmediatamente a 180°C.').mx-auto
-          img.d-block.d-lg-none(src='@/assets/curso/tema2/img23.png', alt='Texto alternativo: La figura muestra la técnica de elaboración de una masa batida por medio del método genovés. A continuación, se explica después de la figura. 1. Calentar los huevos y el azúcar al baño María, batiendo constantemente, hasta alcanzar 40 - 45°C. 2. Retirar del fuego y batir a velocidad alta (con batidora eléctrica) hasta que la mezcla se enfríe, triplique su volumen y adquiera una textura espumosa y de color pálido. 3. Verificar el "punto de cinta": al levantar el batidor, la mezcla debe caer formando una cinta que permanece visible en la superficie durante algunos segundos. 4. Tamizar la harina sobre la mezcla y incorporarla con movimientos envolventes suaves, utilizando una espátula de goma. 5. Verter en moldes enharinados o con papel y hornear inmediatamente a 180°C.').mx-auto
+          img.d-none.d-lg-block(src='@/assets/curso/tema2/img22.png', alt='La figura muestra la técnica de elaboración de una masa batida por medio del método genovés. A continuación, se explica después de la figura. 1. Calentar los huevos y el azúcar al baño María, batiendo constantemente, hasta alcanzar 40 - 45°C. 2. Retirar del fuego y batir a velocidad alta (con batidora eléctrica) hasta que la mezcla se enfríe, triplique su volumen y adquiera una textura espumosa y de color pálido. 3. Verificar el "punto de cinta": al levantar el batidor, la mezcla debe caer formando una cinta que permanece visible en la superficie durante algunos segundos. 4. Tamizar la harina sobre la mezcla y incorporarla con movimientos envolventes suaves, utilizando una espátula de goma. 5. Verter en moldes enharinados o con papel y hornear inmediatamente a 180°C.').mx-auto
+          img.d-block.d-lg-none(src='@/assets/curso/tema2/img23.png', alt='La figura muestra la técnica de elaboración de una masa batida por medio del método genovés. A continuación, se explica después de la figura. 1. Calentar los huevos y el azúcar al baño María, batiendo constantemente, hasta alcanzar 40 - 45°C. 2. Retirar del fuego y batir a velocidad alta (con batidora eléctrica) hasta que la mezcla se enfríe, triplique su volumen y adquiera una textura espumosa y de color pálido. 3. Verificar el "punto de cinta": al levantar el batidor, la mezcla debe caer formando una cinta que permanece visible en la superficie durante algunos segundos. 4. Tamizar la harina sobre la mezcla y incorporarla con movimientos envolventes suaves, utilizando una espátula de goma. 5. Verter en moldes enharinados o con papel y hornear inmediatamente a 180°C.').mx-auto
         figcaption  Nota.  SENA, (2026).
 
     separador
@@ -247,14 +247,14 @@
       .col-md-6.col-lg-6.mb-4(data-aos="fade-down")
         .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
           .tarjeta-label__img-wrapper
-            img(src='@/assets/curso/tema2/img14.png' alt='Masa sucrée')
+            img(src='@/assets/curso/tema2/img14.png' alt='')
           .ms-lg-5.ms-0.ps-md-3
             p.mb-2 <b>Hojaldre común</b>: la mantequilla se incorpora dentro de la <i>détrempe</i> formando un bloque que se envuelve con la masa. Es el método tradicional y requiere mayor destreza para lograr un laminado uniforme sin que la mantequilla se salga.
       
       .col-md-6.col-lg-6.mb-4(data-aos="fade-up")
         .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
           .tarjeta-label__img-wrapper
-            img(src="@/assets/curso/tema2/img15.png", alt="Masa sablée")
+            img(src="@/assets/curso/tema2/img15.png", alt="")
           .ms-lg-5.ms-0.ps-md-3
             p.mb-2 <b>Hojaldre invertido</b>: la mantequilla envuelve a la <em>détrempe</em>, es decir, se invierte el orden tradicional. Esto facilita la ejecución en climas cálidos y produce un hojaldre más regular, con mejor desarrollo y textura más crujiente.
     
@@ -330,14 +330,14 @@
       .col-md-6.col-lg-6.mb-4(data-aos="fade-down")
         .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
           .tarjeta-label__img-wrapper
-            img(src='@/assets/curso/tema2/img18.png' alt='Masa sucrée')
+            img(src='@/assets/curso/tema2/img18.png' alt='')
           .ms-lg-5.ms-0.ps-md-3
             p.mb-2 <b><i>Brioche</i></b>: masa francesa muy enriquecida, con alto contenido de mantequilla (hasta 50 % del peso de la harina) y huevos. Textura suave, delicada y ligeramente dulce. Puede elaborarse en diferentes formatos: <i>brioche</i> con cabeza, <i>brioche</i> nanterre, <i>brioche mousseline</i>.
             
       .col-md-6.col-lg-6.mb-4(data-aos="fade-up")
         .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
           .tarjeta-label__img-wrapper
-            img(src="@/assets/curso/tema2/img19.png", alt="Masa sablée")
+            img(src="@/assets/curso/tema2/img19.png", alt="")
           .ms-lg-5.ms-0.ps-md-3
             p.mb-2 <b>Roscones:</b> masas típicas españolas, aromatizadas con azahar y decoradas con frutas confitadas. El Roscón de Reyes es el ejemplo más representativo. 
             

@@ -24,7 +24,7 @@
         .col-md-6.col-lg-6.mb-4(data-aos="fade-down")
           .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
             .tarjeta-label__img-wrapper
-              img(src='@/assets/curso/tema4/img02.png' alt='Fondant cubierta')
+              img(src='@/assets/curso/tema4/img02.png' alt='')
             .ms-lg-5.ms-0.ps-md-3
               p.mb-2 <b>Budines</b>: postres horneados al baño maría, de textura firme pero suave. Pueden ser de diversos sabores (coco, pan, queso, dulce de leche). El flan y el pudín son ejemplos representativos.
               
@@ -32,7 +32,7 @@
         .col-md-6.col-lg-6.mb-4(data-aos="fade-up")
           .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
             .tarjeta-label__img-wrapper
-              img(src="@/assets/curso/tema4/img03.png", alt="Fondant modelable")
+              img(src="@/assets/curso/tema4/img03.png", alt="")
             .ms-lg-5.ms-0.ps-md-3
               p.mb-2 <b>Natillas</b>: preparación a base de leche, yemas, azúcar y aromatizantes (vainilla, canela, limón). Se espesan por coagulación de las yemas, alcanzando una temperatura de 82–85 °C. Se sirven frías, tradicionalmente acompañadas de galleta.
               
@@ -68,21 +68,21 @@
       .col-md-6.col-lg-6.col-xl-4.mb-4(data-aos="fade-down")
         .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
           .tarjeta-label__img-wrapper
-            img(src='@/assets/curso/tema4/img05.png' alt='Bavarois')
+            img(src='@/assets/curso/tema4/img05.png' alt='')
           .ms-lg-5.ms-0.ps-md-3
             p.mb-2 <b><i>Bavarois</i> (<i>bavaroise</i>)</b>: postre moldeado de textura sedosa, a base de crema inglesa, gelatina y crema <i>chantilly</i> montada. Se refrigera hasta que cuaja. Puede aromatizarse con café, chocolate, frutas o licores.
 
       .col-md-6.col-lg-6.col-xl-4.mb-4(data-aos="fade-down")
         .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
           .tarjeta-label__img-wrapper
-            img(src='@/assets/curso/tema4/img06.png' alt='Soufflé')
+            img(src='@/assets/curso/tema4/img06.png' alt='')
           .ms-lg-5.ms-0.ps-md-3
             p.mb-2 <b><i>Soufflé</i></b>: postre espectacular que se infla en el horno gracias a las claras montadas. Puede ser caliente (<i>soufflé</i> caliente) o frío (<i>soufflé</i> frío, que no se hornea). El <i>soufflé</i> caliente debe servirse inmediatamente salido del horno para disfrutar de su textura esponjosa.
 
       .col-md-6.col-lg-6.col-xl-4.mb-4(data-aos="fade-up")
         .tarjeta.bg-color-5.p-4.rounded-4.tarjeta-label.border-color-1.ms-md-5.h-100
           .tarjeta-label__img-wrapper
-            img(src="@/assets/curso/tema4/img07.png", alt="Mousse")
+            img(src="@/assets/curso/tema4/img07.png", alt="")
           .ms-lg-5.ms-0.ps-md-3
             p.mb-2 <b><i>Mousse</i></b>: preparación aireada que puede ser dulce o salada. La aireación se logra mediante claras montadas o crema <i>chantilly</i>. Puede llevar gelatina para darle mayor firmeza. La <i>mousse</i> de chocolate es la más conocida.
             
@@ -115,19 +115,19 @@
       .col-lg-8
         SlyderF(columnas="col-md-12 col-lg-6")
           .tarjeta.bg-color-7.h-100
-            img(src='@/assets/curso/tema4/img09.png' alt='Helado')
+            img(src='@/assets/curso/tema4/img09.png' alt='')
             .p-4
               h4.text-center Helado (<i>ice cream</i>)
               p.text-center Mezcla de leche, crema, azúcar y aromas, que se bate durante el congelamiento para incorporar aire (crecimiento) y evitar la formación de cristales grandes de hielo.
 
           .tarjeta.bg-color-7.h-100
-            img(src='@/assets/curso/tema4/img10.png' alt='Sorbete')
+            img(src='@/assets/curso/tema4/img10.png' alt='')
             .p-4
               h4.text-center Sorbete (<i>sorbet</i>)
               p.text-center Similar al helado, pero sin lácteos, a base de agua, azúcar y pulpa de fruta. Textura más ligera y refrescante.
 
           .tarjeta.bg-color-7.h-100
-            img(src='@/assets/curso/tema4/img11.png' alt='Semifrío')
+            img(src='@/assets/curso/tema4/img11.png' alt='')
             .p-4
               h4.text-center Semifrío (<i>semifreddo</i>)
               p.text-center Postre congelado que no requiere máquina de helados. Se basa en una <i>mousse</i> o crema (yemas, azúcar, crema montada, claras montadas) que se congela en molde.
